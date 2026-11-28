@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CART3R FPS BOOST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>CART3R <span>FPS BOOST</span></h1>
+            <p>Painel de monitoramento para jogos</p>
+            <div id="connection" class="status">Conectando...</div>
+        </header>
+
+        <section class="hero">
+            <p>META DE FPS</p>
+            <strong id="target">350</strong>
+            <span>FPS desejados no jogo</span>
+        </section>
+
+        <section class="stats">
+            <article>
+                <span>CPU</span>
+                <strong id="cpu">--%</strong>
+            </article>
+            <article>
+                <span>RAM</span>
+                <strong id="ram">--%</strong>
+                <small id="ram-detail">-- / -- GB</small>
+            </article>
+            <article>
+                <span>GPU</span>
+                <strong id="gpu">--</strong>
+                <small id="gpu-detail">Aguardando dados</small>
+            </article>
+        </section>
+
+        <section class="settings">
+            <h2>Configurações</h2>
+
+            <label for="fps">Meta de FPS</label>
+            <select id="fps">
+                <option value="60">60 FPS</option>
+                <option value="120">120 FPS</option>
+                <option value="144">144 FPS</option>
+                <option value="165">165 FPS</option>
+                <option value="240">240 FPS</option>
+                <option value="300">300 FPS</option>
+                <option value="350" selected>350 FPS</option>
+            </select>
+
+            <label for="priority">Prioridade</label>
+            <select id="priority">
+                <option value="balanced">Equilibrada</option>
+                <option value="maximum" selected>Máximo desempenho</option>
+            </select>
+
+            <button id="save">Salvar configurações</button>
+            <p id="message"></p>
+        </section>
+
+        <section class="notice">
+            <h2>Informações</h2>
+            <p id="fps-message">
+                O FPS real depende do jogo e do hardware.
+            </p>
+            <p>Este painel monitora o computador. Ele não força 350 FPS nos jogos.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
